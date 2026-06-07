@@ -32,7 +32,7 @@
 </p>
 
 Hi, I'm **Mohammad Rasoul Rajabi (Rj)** 👋  
-🎓 **Computer Science student from Iran | 18 y/o**  
+🎓 **Computer Science student from Iran |   
 🗓 **Born:** June 13, 2007  
 
 🔭 Currently studying **Computer Science** at  
