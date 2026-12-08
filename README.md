@@ -129,16 +129,47 @@ Islamic Azad University — Tehran, Iran
 
 </div>
 
----
+
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,50:6366F1,100:00E5FF" width="85%"/>
 
+<br/>
+
+# `LET'S CONNECT`
+
+### BUILD SOMETHING GREAT.
+
+*Open to collaboration, new ideas and meaningful projects.*
+
+<br/>
+
+<a href="https://github.com/mrJluppy">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+</a>
+<a href="https://www.linkedin.com/in/mohammd-rasul-rajabi-5795b52a6/">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+<a href="https://www.instagram.com/m.r.rj86ak/">
+<img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
+</a>
+<a href="mailto:kingrasul47@gmail.com">
+<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6366F1,50:00E5FF,100:6366F1" width="85%"/>
+
+<br/>
+
 ### `THINK. BUILD. EXPLORE.`
 
-*Curiosity drives innovation.*
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1500&color=00E5FF&center=true&vCenter=true&width=450&lines=Thanks+for+visiting+my+profile.;See+you+in+the+next+commit+%E2%9A%A1" />
+
+<br/>
+
+<sub>© 2026 RASUL RAJABI · CRAFTED WITH CURIOSITY.</sub>
 
 </div>
