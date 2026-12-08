@@ -93,32 +93,6 @@ Hi, I'm **Mohammad Rasoul Rajabi (Rj)** 👋
 ---
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=2000&pause=600&color=00FFFF&center=true&vCenter=true&width=420&lines=%F0%9F%92%BB+TECH+STACK" />
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FFFF,100:8A2EFF&height=2"/>
-</p>
-
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FFFF,100:8A2EFF&height=2"/>
-</p>
-
-<p align="center">
-
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00FFFF)
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FFFF)
-![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=00FF9C)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF6A00)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-</p>
-
----
-
-<p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=2000&pause=600&color=00FF9C&center=true&vCenter=true&width=520&lines=%F0%9F%93%8A+GITHUB+STATS" />
 </p>
 
