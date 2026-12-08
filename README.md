@@ -93,29 +93,6 @@ Hi, I'm **Mohammad Rasoul Rajabi (Rj)** 👋
 ---
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=300&lines=%F0%9F%8C%90+SOCIALS" />
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00FF,100:00FFFF&height=2"/>
-</p>
-
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FFFF,100:FF00FF&height=2"/>
-</p>
-
-<p align="center">
-<a href="https://discord.gg/empty405"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=00FFFF"/></a>
-<a href="https://instagram.com/m.r.rj86ak"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FF00FF"/></a>
-<a href="https://www.linkedin.com/in/mohammad-rasul-rajabi-5795b52a6/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00AFFF"/></a>
-<a href="https://youtube.com/@KingRj47"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF0033"/></a>
-<a href="mailto:kingrasul47@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FF6A00"/></a>
-</p>
-
----
-
-<p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=2000&pause=600&color=00FFFF&center=true&vCenter=true&width=420&lines=%F0%9F%92%BB+TECH+STACK" />
 </p>
 
